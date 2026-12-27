@@ -1,0 +1,107 @@
+# Airport Wind
+
+The runway wind in full screen.
+
+**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Airport-Wind-Manual-EN.pdf)
+
+![Airport Wind](images/w-day.png)
+
+### What it is
+
+**Airport Wind** is a Windows program that shows the wind at each part of the runway, the QNH, the QFE and the RVR. It fits well on a second screen.
+
+### What it is for
+
+- See wind, QNH and RVR from a distance.
+- Tell that the runway is occupied.
+
+### What you need
+
+- Windows 10 or 11 and an internet connection.
+- EuroScope 3.2 is only needed to follow your airport by itself.
+
+## Installation
+
+### What there is to download
+
+Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+
+| File | What it is for |
+|---|---|
+| [`Airport-Wind-Setup.exe`](download/Airport-Wind-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`Airport-Wind.zip`](download/Airport-Wind.zip?raw=true) | Everything in a folder, with this manual and the licences. |
+| [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) | The program. It does not need installation. |
+| [`Airport-Wind.html`](download/Airport-Wind.html?raw=true) | The same, to open in the browser. |
+| [`Airport-Wind.dll`](download/Airport-Wind.dll?raw=true) | Small plug-in that tells the program at which airport you are. |
+
+### Step by step
+
+1. Open **Airport-Wind-Setup.exe** and press **Install**, or download only **Airport-Wind.exe** to wherever you want.
+2. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. To make it follow your airport, copy **Airport-Wind.dll** to the **Plugins** folder of your vACC and load it in **OTHER SET** > **Plug-ins...** > **Load**.
+
+### Removing
+
+Delete the folder of the program, or use **Uninstall** in the Windows apps. It does not touch the EuroScope files.
+
+## The window
+
+### The display in normal mode
+
+![The display in normal mode](images/w-day-numbered.png)
+
+| No. | What it is |
+|---|---|
+| **1** | Airport: click to choose another one. |
+| **2** | METAR. |
+| **3** | Tabs: **WIND**, **HIST**, **MET**, **RWY** and **LVO**. |
+| **4** | Wind at each end and in the middle of the runway. |
+| **5** | Runway. Click to see it from the other side. |
+| **6** | QNH and QFE. |
+| **7** | Night mode button. |
+| **8** | Button of the **RUNWAY OCCUPIED** notice. |
+
+### Night mode
+
+![Night mode](images/w-night-numbered.png)
+
+### The runway occupied notice
+
+![The runway occupied notice](images/w-daypo-numbered.png)
+
+## Step by step
+
+### Using it
+
+1. Open **Airport-Wind.exe**. It fills the screen where the mouse is.
+2. The airport is the one of your callsign. At a centre, it is the first one you ask with `.QD`.
+3. <kbd>F11</kbd>, <kbd>Esc</kbd> or a double click on an empty place changes to a window and back.
+
+### Night mode
+
+1. Press **Night**, or the <kbd>N</kbd> key. Again goes back to normal.
+
+### Runway occupied
+
+1. When the follow me car goes to inspect the runway, press the grey button on the left or the <kbd>O</kbd> key.
+2. The notice covers the display. Click it to remove it.
+
+> [!NOTE]
+> **RUNWAY OCCUPIED** is only switched on and off by hand. Landings and take-offs do not switch it on.
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| Windows does not let you open the file. | Right-click the file > **Properties** > tick **Unblock** > **OK**. |
+| It shows another airport. | Click the name of the airport and choose **Automatic**, or the one you want. |
+
+If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/Airport-Wind/issues).
+
+## Source code
+
+The program is in [`src`](src) (`python3 build.py` makes the `.exe` and the `.html`, with `pip install ziglang`) and the small plug-in in [`plugin`](plugin).
+
+## Licence
+
+GPL-3.0: [LICENSE](LICENSE). The work of other people is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). For flight simulation only.
