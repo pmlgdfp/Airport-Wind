@@ -4,7 +4,14 @@ The runway wind in full screen.
 
 **English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Airport-Wind-Manual-EN.pdf)
 
-![Airport Wind](images/w-day.png)
+![Airport Wind](images/cover.png)
+
+## Install and use, in short
+
+1. Download [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) and open it. It does not need installation.
+2. To make it follow the airport where you are connected, copy [`Airport-Wind.dll`](download/Airport-Wind.dll?raw=true) to the **Plugins** folder of your vACC and load it in **OTHER SET** > **Plug-ins...** > **Load**.
+
+## Introduction
 
 ### What it is
 
@@ -54,7 +61,7 @@ Delete the folder of the program, or use **Uninstall** in the Windows apps. It d
 |---|---|
 | **1** | Airport: click to choose another one. |
 | **2** | METAR. |
-| **3** | Tabs: **WIND**, **HIST**, **MET**, **RWY** and **LVO**. |
+| **3** | Tabs: **MAIN**, **HIST**, **MET**, **RWY** and **LVO**. |
 | **4** | Wind at each end and in the middle of the runway. |
 | **5** | Runway. Click to see it from the other side. |
 | **6** | QNH and QFE. |

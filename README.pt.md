@@ -4,7 +4,14 @@ O vento da pista em ecrã inteiro.
 
 [English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Airport-Wind-Manual-PT.pdf)
 
-![Airport Wind](images/w-day.png)
+![Airport Wind](images/cover.png)
+
+## Instalar e usar, em resumo
+
+1. Descarrega [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) e abre-o. Não precisa de instalação.
+2. Para ele seguir o aeroporto em que estás ligado, copia [`Airport-Wind.dll`](download/Airport-Wind.dll?raw=true) para a pasta **Plugins** da tua vACC e liga-o em **OTHER SET** > **Plug-ins...** > **Load**.
+
+## Introdução
 
 ### O que é
 
@@ -54,7 +61,7 @@ Apaga a pasta do programa, ou usa **Desinstalar** nas aplicações do Windows. N
 |---|---|
 | **1** | Aeroporto: clica para escolher outro. |
 | **2** | METAR. |
-| **3** | Separadores: **WIND**, **HIST**, **MET**, **RWY** e **LVO**. |
+| **3** | Separadores: **MAIN**, **HIST**, **MET**, **RWY** e **LVO**. |
 | **4** | Vento em cada ponta e no meio da pista. |
 | **5** | Pista. Clica para a ver do outro lado. |
 | **6** | QNH e QFE. |
