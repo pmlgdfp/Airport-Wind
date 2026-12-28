@@ -8,8 +8,11 @@ The runway wind in full screen.
 
 ## Install and use, in short
 
-1. Download [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) and open it. It does not need installation.
-2. To make it follow the airport where you are connected, copy [`Airport-Wind.dll`](download/Airport-Wind.dll?raw=true) to the **Plugins** folder of your vACC and load it in **OTHER SET** > **Plug-ins...** > **Load**.
+1. Download [`Airport-Wind-Quick.exe`](download/Airport-Wind-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+2. The program opens and stays on the desktop. It follows by itself the airport where you are connected in EuroScope.
+3. Without installing: download only [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) and open it.
+
+There is also the normal installer, the `.zip` and the single files: see [Installation](#installation).
 
 ## Introduction
 
@@ -35,21 +38,30 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 | File | What it is for |
 |---|---|
-| [`Airport-Wind-Setup.exe`](download/Airport-Wind-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`Airport-Wind-Quick.exe`](download/Airport-Wind-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Airport-Wind-Setup.exe`](download/Airport-Wind-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
 | [`Airport-Wind.zip`](download/Airport-Wind.zip?raw=true) | Everything in a folder, with this manual and the licences. |
 | [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) | The program. It does not need installation. |
 | [`Airport-Wind.html`](download/Airport-Wind.html?raw=true) | The same, to open in the browser. |
 | [`Airport-Wind.dll`](download/Airport-Wind.dll?raw=true) | Small plug-in that tells the program at which airport you are. |
 
-### Step by step
+### The quick way
+
+1. Close EuroScope.
+2. Double-click **Airport-Wind-Quick.exe** and accept the permission request of Windows. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. When it says **Done**, the program opens. It stays on the desktop and in the Start menu, and follows the airport where you are connected in EuroScope.
+
+> [!TIP]
+> To take it out, open **Airport-Wind-Quick.exe** again and answer **Yes**. If the vACC sends a new package and the tool no longer appears, open it too: it switches the tool on again.
+
+### The normal way and by hand
 
 1. Open **Airport-Wind-Setup.exe** and press **Install**, or download only **Airport-Wind.exe** to wherever you want.
-2. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
-3. To make it follow your airport, copy **Airport-Wind.dll** to the **Plugins** folder of your vACC and load it in **OTHER SET** > **Plug-ins...** > **Load**.
+2. To make it follow your airport, copy **Airport-Wind.dll** to the **Plugins** folder of your vACC and load it in **OTHER SET** > **Plug-ins...** > **Load**.
 
 ### Removing
 
-Delete the folder of the program, or use **Uninstall** in the Windows apps. It does not touch the EuroScope files.
+Open **Airport-Wind-Quick.exe** again and answer **Yes**, or use **Uninstall** in the Windows apps.
 
 ## The window
 
@@ -108,6 +120,8 @@ If none of this helps, open an **Issue** on the project page (https://github.com
 ## Source code
 
 The program is in [`src`](src) (`python3 build.py` makes the `.exe` and the `.html`, with `pip install ziglang`) and the small plug-in in [`plugin`](plugin).
+
+The installers are in [`installer`](installer) (NSIS). [`plugon.cpp`](installer/plugon.cpp) is what switches the plug-ins on in the EuroScope profiles.
 
 ## Licence
 
