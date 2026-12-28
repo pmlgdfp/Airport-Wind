@@ -2,15 +2,17 @@
 
 The runway wind in full screen.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Airport-Wind-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Airport-Wind/releases/latest) · [Manual in PDF](manual/Airport-Wind-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Airport-Wind/total?label=downloads)
 
 ![Airport Wind](images/cover.png)
 
 ## Install and use, in short
 
-1. Download [`Airport-Wind-Quick.exe`](download/Airport-Wind-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Airport-Wind-Quick.exe`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. The program opens and stays on the desktop. It follows by itself the airport where you are connected in EuroScope.
-3. Without installing: download only [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) and open it.
+3. Without installing: download only [`Airport-Wind.exe`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind.exe) and open it.
 
 There is also the normal installer, the `.zip` and the single files: see [Installation](#installation).
 
@@ -34,16 +36,16 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Airport-Wind/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Airport-Wind-Quick.exe`](download/Airport-Wind-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Airport-Wind-Setup.exe`](download/Airport-Wind-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Airport-Wind.zip`](download/Airport-Wind.zip?raw=true) | Everything in a folder, with this manual and the licences. |
-| [`Airport-Wind.exe`](download/Airport-Wind.exe?raw=true) | The program. It does not need installation. |
-| [`Airport-Wind.html`](download/Airport-Wind.html?raw=true) | The same, to open in the browser. |
-| [`Airport-Wind.dll`](download/Airport-Wind.dll?raw=true) | Small plug-in that tells the program at which airport you are. |
+| [`Airport-Wind-Quick.exe`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Airport-Wind-Setup.exe`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Airport-Wind.zip`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind.zip) | Everything in a folder, with this manual and the licences. |
+| [`Airport-Wind.exe`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind.exe) | The program. It does not need installation. |
+| [`Airport-Wind.html`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind.html) | The same, to open in the browser. |
+| [`Airport-Wind.dll`](https://github.com/pmlgdfp/Airport-Wind/releases/latest/download/Airport-Wind.dll) | Small plug-in that tells the program at which airport you are. |
 
 ### The quick way
 
